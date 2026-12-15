@@ -63,3 +63,6 @@ I'm a platform engineer (Kubernetes, Helm, Terraform/OpenTofu, GitOps, GCP) who 
   - If there are any caveats, gotchas, or foot-guns to be aware of, and only if they can't be eliminated. First try to eliminate the foot-gun or make it obvious either with code structure or the type system. For example, if we have a set of boolean flags and some combinations are invalid, consider replacing them with an enum.
 - Specifically, never add a comment that is a restatement of a function or variable name.
 - No over-engineering. Don't add unnecessary abstractions, factory patterns, or middleware when simple functions would work. Don't think "enterprise" when you need "working".
+
+## Machine-specific
+@~/.claude/CLAUDE.local-global.md
