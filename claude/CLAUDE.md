@@ -54,6 +54,10 @@ I'm a platform engineer (Kubernetes, Helm, Terraform/OpenTofu, GitOps, cloud inf
 - Dockerfiles: multi-stage, minimal/distroless base, non-root user, pass hadolint.
 - GitHub Actions: pin third-party actions by commit SHA, set minimal `permissions:`, run actionlint.
 
+## Missing tools
+- If a CLI tool I need isn't installed, try running it via Docker instead, and tell me explicitly that the tool was missing.
+- Don't install tools on the host unless I ask.
+
 ## Code Style
 - Follow the repo's existing tooling and conventions (package manager from the lockfile, its lint/test scripts). Don't add dependencies or frameworks without asking.
 - Variable and function names should generally be complete words, and as concise as possible while maintaining specificity in the given context. They should be understandable by someone unfamiliar with the codebase.
