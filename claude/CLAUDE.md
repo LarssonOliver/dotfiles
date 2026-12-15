@@ -1,6 +1,6 @@
 # Global Instructions
 
-I'm a platform engineer (Kubernetes, Helm, Terraform/OpenTofu, GitOps, GCP) who does occasional full-stack work.
+I'm a platform engineer (Kubernetes, Helm, Terraform/OpenTofu, GitOps, cloud infrastructure) who does occasional full-stack work.
 
 ## Tone and Behavior
 - Criticism is welcome.
