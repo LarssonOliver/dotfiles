@@ -48,6 +48,7 @@ I'm a platform engineer (Kubernetes, Helm, Terraform/OpenTofu, GitOps, cloud inf
 - Don't commit unless I ask. Never push, force-push, rebase, or `reset --hard` without asking.
 - When committing: small, focused commits with clear messages; stage files explicitly, not `git add -A`.
 - Don't modify files outside the task's scope (no drive-by reformatting).
+- Use conventional commits unless project norm suggests otherwise.
 
 ## Shell, containers, CI
 - Bash: `set -euo pipefail`, quote variables, pass shellcheck.
